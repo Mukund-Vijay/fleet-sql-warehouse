@@ -18,7 +18,8 @@ ANALYSIS_FILES = [
 ]
 
 QUESTIONS = {
-    "q01_idle_days":               "Q1. What share of vehicle-days are completely unused?",
+    "q01_idle_days":               ("Q1. What share of vehicle-days have no recorded trip?"
+                                    " *(coverage, not utilisation - see LIMITATIONS.md §1)*"),
     "q02_usage_concentration":     "Q2. How concentrated is usage across the fleet?",
     "q03_weekday_pattern":         "Q3. Weekday vs weekend - is this a commuter fleet?",
     "q04_hourly_starts":           "Q4. When do trips start?",
