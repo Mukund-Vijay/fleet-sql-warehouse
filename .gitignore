@@ -1,0 +1,13 @@
+# Data is NOT committed - it is large and freely available from the source.
+# See README "Running it" for how to fetch it.
+data/raw/
+data/*.parquet
+data/*.duckdb
+data/*.duckdb.wal
+
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.DS_Store
