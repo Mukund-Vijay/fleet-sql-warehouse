@@ -190,3 +190,9 @@ docs/
 ```
 
 `fact_vehicle_day` is built on a **date spine** — a row for every vehicle-day in each vehicle's observation window, so days with no activity exist as explicit zeros instead of vanishing from a `GROUP BY`. Without it, "average trips per day" reads 1.37 instead of 0.31: a **4.4x overstatement** produced entirely by rows that were never there.
+
+---
+
+## Companion project
+
+[**fleet-retirement-model**](https://github.com/Mukund-Vijay/fleet-retirement-model) — an optimal vehicle-replacement model built on 24 years of real municipal fleet accounting (818,903 vehicle-months). This project derives *operational* facts from raw sensor data; that one models *financial* decisions from cost data. Together they cover both halves of a connected-fleet analytics stack.
